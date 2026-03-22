@@ -1,0 +1,9 @@
+pinecone
+google-generativeai
+python-dotenv
+tqdm
+langchain-text-splitters
+langchain-core
+langchain-google-genai
+ragas
+datasets
